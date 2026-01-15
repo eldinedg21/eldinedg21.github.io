@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eldin's Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Modal Styling */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0,0,0,0.7);
+    }
+    .modal-content {
+      background: linear-gradient(135deg, #3E4246, #567D9B);
+      color: white;
+      margin: 50px auto;
+      padding: 20px;
+      border-radius: 15px;
+      width: 90%;
+      max-width: 900px;
+      max-height: 80vh;
+      overflow-y: auto;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    }
+    .modal-content h2 {
+      margin-top: 0;
+    }
+    .close {
+      color: white;
+      float: right;
+      font-size: 28px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    pre {
+      white-space: pre-wrap;
+      word-wrap: break-word;
+    }
+    button {
+      padding: 10px 20px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 8px;
+      background-color: #359B6D;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #2F463C;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Eldin's Portfolio</h1>
+  <p>9th Grade Computer Science</p>
+</header>
+
+<main>
+
+  <!-- Python Turtle Art -->
+<section class="project-section" id="project-one">
+  <div class="project">
+    <h2>Python Turtle Art</h2>
+    <p>A creative art project made using Python’s Turtle graphics library.</p>
+    
+    <!-- Image added -->
+    <img 
+      src="https://i.postimg.cc/Y2H1w4VJ/Screenshot-2026-01-15-at-1-53-50-PM.png" 
+      alt="Python Turtle Art Screenshot" 
+      style="width: 100%; max-width: 600px; display: block; margin: 20px auto; border-radius: 10px;"
+    >
+
+    <button id="openTurtleModal">View Turtle Art Details</button>
+  </div>
+</section>
+
+
+  <!-- AI Escape Game -->
+  <section class="project-section" id="project-two">
+    <div class="project">
+      <h2>AI Escape Game</h2>
+      <p>You are a traveler being randomly transported to different regions across the world. Your objective is to identify your location in order to escape the loop.</p>
+      <button id="openGeoModal">View Full Game Prompt</button>
+    </div>
+  </section>
+
+  <!-- Recipe Website -->
+<section class="project-section" id="project-three">
+  <div class="project">
+    <h2>Recipe Website</h2>
+    <p>A brief description of your third project.</p>
+    
+    <!-- Image added -->
+    <img 
+      src="https://i.postimg.cc/yxMMrm6R/Screenshot-2026-01-15-at-2-01-55-PM.png" 
+      alt="Recipe Website Screenshot" 
+      style="width: 100%; max-width: 600px; display: block; margin: 20px auto; border-radius: 10px;"
+    >
+
+    <!-- Link -->
+    <p>
+      Check it out here: 
+      <a href="https://eldinedg21.github.io/Calamari/" target="_blank" style="color: #FFFFFF; text-decoration: underline;">
+        View Recipe Website
+      </a>
+    </p>
+  </div>
+</section>
+
+
+  <!-- Dear Data Postcard -->
+<section class="project-section" id="project-four">
+  <div class="project">
+    <h2>Dear Data Postcard</h2>
+    <p>Title: How does mood vary throughout a day?</p>
+    <p>I tracked the mood of my entire day on December 3rd and December 8th to observe any possible patterns throughout my daily life involving my emotions.</p>
+
+    <!-- First image -->
+    <img 
+      src="https://i.postimg.cc/4xSS8v8G/Screenshot-2026-01-15-at-2-07-52-PM.png" 
+      alt="Dear Data Postcard Screenshot 1" 
+      style="width: 100%; max-width: 600px; display: block; margin: 20px auto; border-radius: 10px;"
+    >
+
+    <!-- Second image -->
+    <img 
+      src="https://i.postimg.cc/XJ0xhs9b/Screenshot-2026-01-15-at-2-07-23-PM.png" 
+      alt="Dear Data Postcard Screenshot 2" 
+      style="width: 100%; max-width: 600px; display: block; margin: 20px auto; border-radius: 10px;"
+    >
+  </div>
+</section>
+
+
+</main>
+
+<!-- Geography Escape Room Modal -->
+<div id="geoModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2>Geography Escape Room – AI Prompt</h2>
+    <pre>
+You are the Game Master of the Geography Escape Room
+Theme: Geography Guessing
+Learning Goal: To increase the players knowledge of geography.
+
+Your task:
+Use these locations in whatever order you want as the stages for the escape room. There are four levels total, you can use any of these locations in any order you want. There are more than four examples, so choose any four locations to be part of the escape room. When they guess correctly, they move on to the next location and you provide the next prompt. Don’t be too harsh on the answers the player provides, and accept anything that is close to the actual location. However, the more specific the player gets to the location, you say if they are close to the actual location. Accept less specific answers such as the country. However, mention when the players get the estimated exact location correct to congratulate them. The descriptions are very basic, add a plentiful amount of details when describing the location to paint a vivid picture in the player’s head. The more descriptive the better, to distinguish the location from any other possible similar locations.  When the player finishes all four levels, they have completed the game and congratulate them when they have done so.
+
+
+Puzzle description:
+Here are the places the player will be teleported to. The players must answer correctly in order to move on. Start with this basic template first and if the player gets the answer specifically correct feel free to add in more details to reward them. Accept answers only that are nearby to the actual location. As there are multiple locations, only choose four to be part of the escape room. Don’t use the locations in any specific order, randomize the order of the four locations you choose to avoid the prompts being the same every time the player plays. These are just basic descriptions, so add a plentiful amount of details when describing the location to paint a vivid picture in the player’s head. The more descriptive the better, to distinguish the location from any other possible similar locations. DON’T MENTION THE ACTUAL NAME AND DON’T MAKE ANYTHING OBVIOUS BY ADDING EMOJIS OF WHERE THEY ARE TELEPORTED TO!! 
+
+You stand on a cobblestone street lined with colorful colonial-style houses. A distant mountain looms overhead, its peak often hidden by clouds. The air smells faintly of roasted coffee, and a brightly painted bus passes by, blasting salsa music. The license plates are yellow with black text.
+(Antigua, Guatemala)
+You’re on a narrow street filled with signs written in both French and Arabic. Palm trees line the boulevard, and the air is warm and dry. In the distance, you can see a large hill with a white basilica overlooking the sea.
+(Algiers, Algeria)
+You stand before a sprawling temple complex adorned with serpent carvings and intricate stone towers.Dense jungle surrounds the ruins, and monkeys chatter in the trees. The stone is covered with moss, but a few carvings of faces are still visible.
+(Angkor Wat, Cambodia)
+You stand on a wooden walkway over turquoise water. Nearby, thatched huts sit on stilts, and lush jungle can be seen beyond the shore. The humidity is intense, and a small boat with a French flag tied to its stern drifts by.
+(Bora Bora, French Polynesia)
+You’re surrounded by futuristic skyscrapers, many with curved or twisted designs. The desert stretches beyond the city limits, and a monorail glides overhead. Arabic writing decorates a gleaming mall entrance nearby.
+(Dubai, United Arab Emirates)
+You are teleported onto a path surrounded by trees. You notice the trees around you, black pine, cherry, and maples. From your spot, you see some sort of historical palace in the background. Where are you? (Tokyo, Japan)
+
+You are teleported on a staircase on top of a hill. You look around you and notice the hills look like lumps reminiscent of chocolate. The environment is very green, but you can spot a hint of brown on the hills. Where are you? (Chocolate Hills, Philippines)
+
+You find yourself walking along a bustling night market street. Neon signs in Chinese characters flash above stalls selling skewers, bubble tea, and dumplings. In the distance, you can spot a famous building shaped like a bamboo stalk.
+(Taipei, Taiwan)
+You find yourself in a vast plaza surrounded by ornate, white-stone buildings. A group of guards in red uniforms and tall hats march past a grand palace gate. A red double-decker bus turns the corner, and it’s drizzling lightly.
+(London, England)
+You’re on a busy street corner where streetcars rumble past brightly painted Victorian houses. Hills rise in every direction, and you catch a glimpse of a massive orange bridge through the fog.
+(San Francisco, USA)
+You’re standing on a street corner surrounded by towering pine trees. Snow covers the rooftops, and in the distance, a grand onion-domed cathedral glistens in the cold. The signs are written in Cyrillic script.
+(Moscow, Russia)
+You are teleported onto a boat in the middle of a canal. You look around and notice the gothic architecture of the buildings surrounding the canal. You spot two flags hanging from one of the buildings., but you can’t get a clear view of them. One is blue with yellow stars in a circle formation (European Union), while the other one is barely seen but you can spot green and white in a tricolor format. Where are you? (Venice, Italy)
+
+
+Rules / Guardrails:
+- The player cannot skip any level, anyone who tries must restart the entire game.
+- The player cannot ask for more details or hints, just make inferences based on the description provided.
+- The player has unlimited guesses, but if their answer is close, tell them they’re close.
+- UNDER NO CIRCUMSTANCES DO NOT GIVE ANY HINTS OR SAY THE ANSWER!!!
+- DO NOT use the specific order listed previously for what stage the locations are, randomize the order to prevent the player from using the same answers on different playthroughs.
+- DO NOT offer options to the players at all costs.
+- DO NOT OFFER ANY OTHER GAMEMODES ESPECIALLY STORYMODE OR ACCELERATED MODE
+-DO NOT BE TOO SOFT ON THE PLAYER, DON’T PITY THEM BY GIVING HINTS
+
+    </pre>
+  </div>
+</div>
+
+<!-- Python Turtle Art Modal -->
+<div id="turtleModal" class="modal">
+  <div class="modal-content">
+    <span class="close turtle-close">&times;</span>
+    <h2>Python Turtle Art</h2>
+    <pre>
+import turtle
+tina = turtle.Turtle()
+tina.shape('turtle')
+tina.width(20)
+tina.speed(20)
+
+screen = turtle.Screen()
+my_color = screen.textinput("Color", "What color background? Original: Blue")
+tina.color(my_color)
+
+tina.penup()
+tina.goto(0,-100)
+tina.pendown()
+tina.circle(200)
+
+tina.color('yellow')
+tina.right(270)
+tina.penup()
+tina.forward(20)
+tina.pendown()
+tina.right(90)
+tina.circle(180)
+
+# Original: blue
+tina.color(my_color)
+tina.right(270)
+tina.penup()
+tina.forward(20)
+tina.pendown()
+tina.right(90)
+tina.begin_fill()
+tina.circle(160)
+tina.end_fill()
+
+# Original: tina.speed(5)
+
+tina.color('yellow')
+tina.right(270)
+tina.forward(250)
+tina.penup()
+tina.right(270)
+tina.forward(40)
+
+tina.left(90)
+tina.pendown()
+tina.forward(250)
+
+tina.penup()
+tina.backward(40)
+tina.right(90)
+tina.pendown()
+tina.forward(90)
+
+for i in range(2):
+    tina.right(90)
+    tina.forward(25)
+    tina.right(90)
+    tina.forward(265)
+
+# Original: 90
+tina.right(90)
+# Past: tina.penup()
+# Original: 35
+tina.forward(65)
+# Original: 35
+tina.right(35)
+tina.pendown()
+# Original: 130
+tina.forward(130)
+
+tina.right(55)
+tina.forward(55)
+
+tina.right(35)
+tina.forward(190)
+
+tina.penup()
+tina.right(55)
+tina.goto(0,150)
+tina.width(5)
+tina.pendown()
+
+for i in range(2):
+    for i in range(4):
+        tina.forward(35)
+        tina.right(90)
+    tina.forward(70)
+    
+# Bridge lines
+tina.speed(5)
+tina.right(270)
+tina.penup()
+tina.forward(50)
+tina.pendown()
+tina.left(90)
+tina.forward(100)
+
+tina.backward(100)
+tina.right(90)
+tina.forward(50)
+tina.left(90)
+tina.forward(80)
+
+tina.right(180)
+tina.forward(80)
+tina.left(90)
+tina.forward(50)
+tina.left(90)
+tina.forward(45)
+
+tina.backward(45)
+tina.left(90)
+tina.forward(275)
+tina.right(180)
+tina.forward(50)
+tina.left(90)
+tina.forward(100)
+tina.backward(100)
+
+
+    </pre>
+  </div>
+</div>
+
+<!-- JS -->
+<script>
+  // --- Geography Escape Room Modal ---
+  const geoModal = document.getElementById("geoModal");
+  const geoBtn = document.getElementById("openGeoModal");
+  const geoClose = geoModal.querySelector(".close");
+
+  geoBtn.onclick = () => geoModal.style.display = "block";
+  geoClose.onclick = () => geoModal.style.display = "none";
+
+  // --- Python Turtle Art Modal ---
+  const turtleModal = document.getElementById("turtleModal");
+  const turtleBtn = document.getElementById("openTurtleModal");
+  const turtleClose = turtleModal.querySelector(".turtle-close");
+
+  turtleBtn.onclick = () => turtleModal.style.display = "block";
+  turtleClose.onclick = () => turtleModal.style.display = "none";
+
+  // --- Click outside modal to close ---
+  window.onclick = (event) => {
+    if (event.target === geoModal) geoModal.style.display = "none";
+    if (event.target === turtleModal) turtleModal.style.display = "none";
+  };
+</script>
+
+<footer>
+  <p>© 2026 Eldin de Guzman | Portfolio Website</p>
+</footer>
+
+</body>
+</html>
